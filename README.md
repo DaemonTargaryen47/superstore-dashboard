@@ -10,7 +10,7 @@ in an interactive Power BI dashboard with DAX measures and dynamic slicers.
 👉 [Click here to view the interactive dashboard] (Link will be updated soon)
 
 ## 📸 Dashboard Preview
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.PNG)
 
 ## 🔍 Key Insights
 - **Furniture problem:** Generates 32% of total sales but only 6.4% of profit
